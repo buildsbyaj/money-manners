@@ -32,7 +32,7 @@ header p{margin:12px 0 0;max-width:62ch;opacity:.92}
   <div class="wrap">
     <h1>Money Manners privacy policy</h1>
     <p>Money Manners is a budgeting app. Your budget is yours: we never sell your data, never show your amounts or payees to anyone, and never ask for your bank login.</p>
-    <div class="meta"><span>Effective 17 December 2026</span><span>Applies to the Money Manners app on Android and iOS</span></div>
+    <div class="meta"><span>Effective 18 December 2026</span><span>Applies to the Money Manners app on Android, iOS and the web</span></div>
   </div>
 </header>
 
@@ -48,7 +48,7 @@ nav.toc .scroll{display:flex;gap:18px;white-space:nowrap;font-size:14px}
   <div class="wrap">
     <h2>The short version</h2>
     <ul>
-      <li>You sign in with Google so your budget can be saved to your account and restored on a new phone.</li>
+      <li>You sign in with Google so your budget can be saved to your account and opened on your other devices.</li>
       <li>We store your name, email and a copy of your budget (accounts, categories, transactions, targets) on secure servers in India.</li>
       <li>We collect anonymous app-usage events (for example, “a transaction was added”), never your amounts, payees or notes. You can switch this off in Settings.</li>
       <li>No ads, no selling or renting of data, no bank logins, no advertising IDs.</li>
@@ -89,9 +89,10 @@ th{font-weight:600;color:var(--muted);font-size:13px}
     <thead><tr><th>Data</th><th>What exactly</th><th>Why</th></tr></thead>
     <tbody>
       <tr><td>Account details</td><td>Your name, email address and profile picture link from your Google account, and a user ID we create.</td><td>To sign you in and keep your budget tied to you.</td></tr>
-      <tr><td>Your budget</td><td>What you enter in the app: account names and balances, categories and groups, money you assign, transactions (amount, date, payee, note, flag), recurring entries, targets, and your chosen currency.</td><td>To run the app, and to save a copy to your account so you can restore it on a new phone.</td></tr>
-      <tr><td>App usage (anonymous)</td><td>Events such as “a transaction was added”, “a target was set” or “a walkthrough was finished”, the screen shown, and basic device facts (model, operating system, app version, approximate country). Events never include amounts, balances, payee names, notes, category or account names, or your email.</td><td>To understand which features help people and fix what confuses them.</td></tr>
-      <tr><td>Device ID for backups</td><td>A random ID created by the app for each phone.</td><td>To tell which phone saved the latest copy of your budget.</td></tr>
+      <tr><td>Your budget</td><td>What you enter in the app: account names and balances, categories and groups, money you assign, transactions (amount, date, payee, note, flag), recurring entries, targets, and your chosen currency.</td><td>To run the app, and to save a copy to your account so you can use it on a new phone or in a browser.</td></tr>
+      <tr><td>App usage (anonymous)</td><td>Events such as “a transaction was added”, “a target was set” or “a walkthrough was finished”, the screen shown, and basic device facts (model, operating system, app version, approximate country). Events never include amounts, balances, payee names, notes, category or account names, or your email.</td><td>To understand which features help people and fix what confuses them. The web app doesn’t send these.</td></tr>
+      <tr><td>Feedback you send</td><td>The message you write in Settings → Send feedback, with the app version, operating system and phone model.</td><td>To read it, fix problems and reply to you.</td></tr>
+      <tr><td>Device ID for backups</td><td>A random ID created by the app for each phone or browser.</td><td>To tell which device saved the latest copy of your budget.</td></tr>
     </tbody>
   </table>
   <h3>What we don’t collect</h3>
@@ -100,8 +101,8 @@ th{font-weight:600;color:var(--muted);font-size:13px}
     <li>Advertising IDs (Android Advertising ID, Apple IDFA) or SSAID. These are switched off.</li>
     <li>Your contacts, photos, location, messages or microphone.</li>
   </ul>
-  <h3>Data that stays on your phone</h3>
-  <p>The working copy of your budget lives in a database on your phone. Daily reminders are scheduled on your phone and never sent through us. Files you export (CSV or backup files) go wherever you choose to save or share them; we don’t receive them.</p>
+  <h3>Data that stays on your device</h3>
+  <p>The working copy of your budget lives in a database on your phone or, if you use the web app, in your browser’s storage for this site. The web app also keeps your sign-in and theme there. It sets no tracking cookies. Signing out clears your budget from that browser, so always sign out on a shared computer. Daily reminders are scheduled on your phone and never sent through us. Files you export (CSV or backup files) go wherever you choose to save or share them; we don’t receive them.</p>
 </section>
 
 <section id="use">
@@ -122,6 +123,8 @@ th{font-weight:600;color:var(--muted);font-size:13px}
     <tbody>
       <tr><td>Google (Google Sign-In)</td><td>Lets you sign in with your Google account.</td><td>Name, email, profile picture link.</td></tr>
       <tr><td>Supabase</td><td>Hosts our database and sign-in service.</td><td>Account details and the saved copy of your budget.</td></tr>
+      <tr><td>Cloudflare</td><td>Carries the app’s requests to our database, so it works on networks that block it.</td><td>Account details and your budget pass through encrypted in transit; we don’t store them there.</td></tr>
+      <tr><td>GitHub (Pages)</td><td>Serves this website and the web app’s files.</td><td>Your IP address and browser details, as with any website. Never your budget.</td></tr>
       <tr><td>Google (Firebase / Google Analytics)</td><td>Counts anonymous app-usage events.</td><td>Usage events and basic device facts. No amounts, payees or notes.</td></tr>
     </tbody>
   </table>
@@ -148,7 +151,7 @@ th{font-weight:600;color:var(--muted);font-size:13px}
     <li><strong>Turn off usage data:</strong> Settings → Share anonymous usage.</li>
     <li><strong>See and correct your data:</strong> everything you entered is visible and editable in the app.</li>
     <li><strong>Take a copy:</strong> Settings → Back up everything, or Export transactions (CSV).</li>
-    <li><strong>Sign out:</strong> Settings → Sign out saves your budget to your account and clears it from the phone.</li>
+    <li><strong>Sign out:</strong> Settings → Sign out saves your budget to your account and clears it from that phone or browser.</li>
     <li><strong>Delete everything:</strong> see the next section.</li>
   </ul>
   <p>Under India’s Digital Personal Data Protection Act, 2023, you can ask us for a summary of your data, ask us to correct or erase it, nominate someone to act for you, and raise a grievance. If you’re elsewhere, you may have similar rights under your local law (such as the GDPR). Email <a href="mailto:buildsbyaj@gmail.com">buildsbyaj@gmail.com</a> and we’ll respond within 30 days. If you’re not satisfied with our reply, you can complain to the Data Protection Board of India or your local authority.</p>
@@ -157,7 +160,7 @@ th{font-weight:600;color:var(--muted);font-size:13px}
 <section id="delete-account">
   <h2>Delete your account</h2>
   <div class="del">
-    <p style="margin-top:0"><strong>In the app:</strong> open Money Manners → Settings → Danger Zone → <strong>Delete my account</strong>, and confirm. This permanently deletes your account, the copy of your budget saved to it, and the budget on that phone.</p>
+    <p style="margin-top:0"><strong>In the app:</strong> open Money Manners → Settings → Danger Zone → <strong>Delete my account</strong>, and confirm. This permanently deletes your account, the copy of your budget saved to it, and the budget on that device.</p>
     <p style="margin-bottom:0"><strong>Without the app:</strong> email <a href="mailto:buildsbyaj@gmail.com?subject=Delete%20my%20Money%20Manners%20account">buildsbyaj@gmail.com</a> from the Google account you signed in with, with the subject “Delete my Money Manners account”. We’ll delete your account and all data stored with it within 30 days and confirm by email. Anonymous usage events aren’t linked to your account and expire on their own.</p>
   </div>
 </section>
