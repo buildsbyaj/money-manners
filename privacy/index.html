@@ -3,6 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Content-Security-Policy. The inline <script> is allowed by its hash: after editing it,
+     update the sha256 below (or the script will stop running). -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-X1ELBaxPBjv8iasyyZnZOWdkVej0whzguP6hJWg+mSA='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Money Manners privacy policy</title>
 <meta name="claude:search" content="The privacy policy for the Money Manners budgeting app. It explains what data the app collects, why, who processes it, how long it is kept, and how to delete your account. A plain, readable legal page with a table of contents and a section for account deletion requests.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -43,6 +47,8 @@ header p{margin:12px 0 0;max-width:62ch;opacity:.92}
 .summary li{margin:6px 0}
 nav.toc{border-bottom:1px solid var(--line);padding:14px 0}
 nav.toc .scroll{display:flex;gap:18px;white-space:nowrap;font-size:14px}
+nav.toc a{flex:none}
+@media(min-width:600px){nav.toc .scroll{flex-wrap:wrap;gap:8px 18px}}
 </style>
 <section class="summary">
   <div class="wrap">

@@ -3,6 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <!-- Content-Security-Policy: only this site's own scripts run, and the app only talks to our API
+         proxy. Sign-in with Google is a page navigation, so it needs no entry here. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; connect-src 'self' https://money-manners-api.buildsbyaj.workers.dev; img-src 'self' data: blob: https://*.googleusercontent.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     <title>Money Manners</title>
     <meta name="description" content="Your Money Manners budget, in the browser." />
     <meta name="theme-color" content="#0C0C0C" />
@@ -36,6 +40,6 @@
   <body>
     <noscript>Money Manners needs JavaScript to run.</noscript>
     <div id="root"></div>
-  <script src="/money-manners/app/_expo/static/js/web/index-d9dd7d28db892d832879e3a0781fea31.js" defer></script>
+  <script src="/money-manners/app/_expo/static/js/web/index-f696236b8f97d00b83ffe626ef3a5534.js" defer></script>
 </body>
 </html>
