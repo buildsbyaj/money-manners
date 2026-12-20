@@ -12,8 +12,8 @@
 <meta property="og:title" content="Money Manners: give every rupee a job">
 <meta property="og:description" content="A free zero-based budgeting app for the web and your phone. No bank logins.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://buildsbyaj.github.io/money-manners/">
-<meta property="og:image" content="https://buildsbyaj.github.io/money-manners/img/icon-512.png">
+<meta property="og:url" content="https://moneymanners.imajine.app/">
+<meta property="og:image" content="https://moneymanners.imajine.app/img/icon-512.png">
 <meta name="theme-color" content="#0C0C0C">
 <link rel="icon" href="favicon.png">
 <style>
@@ -49,6 +49,9 @@ header nav a{text-decoration:none;color:var(--grey);padding:10px 0}header nav a:
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,64px);align-items:center;min-height:min(720px,calc(100vh - 68px))}
 .hero .say{padding-block:48px}.hero p{font-size:21px;margin:24px 0 32px;max-width:32ch}
 .hero small{display:block;margin-top:24px;font-size:15px;max-width:40ch}
+.soon{display:flex;flex-wrap:wrap;gap:12px;list-style:none;margin:28px 0 0;padding:0}
+.soon li{display:flex;align-items:center;gap:12px;border:2px solid var(--ink);padding:10px 16px 10px 12px;font-weight:600;font-size:17px;line-height:1.25}
+.soon svg{width:24px;height:24px;flex:none}.soon span{display:block;font-weight:400;font-size:15px}
 .scene{position:relative;align-self:stretch;min-height:520px}
 .phone{position:absolute;background:#000;padding:9px;width:min(310px,78%);box-shadow:14px 14px 0 var(--yellow2)}
 .scene .phone{left:50%;top:64px;transform:translateX(-50%) rotate(7deg)}
@@ -127,7 +130,11 @@ footer img{height:26px;width:auto;margin-bottom:16px}footer b{display:block;colo
     <h1>Where did your salary go?</h1>
     <p>Give every rupee a job before you spend it, and you’ll always know. Money Manners teaches your cash to behave.</p>
     <a class="btn dark" href="app/">Start budgeting free</a>
-    <small>Works in your browser. Sign in with Google, no card needed. Android app coming to Google Play.</small>
+    <small>Works in your browser. Sign in with Google, no card needed.</small>
+    <ul class="soon" aria-label="Phone apps">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 2h12v20H6z"/><path d="M10 18.5h4"/></svg><div>Android app<span>Coming soon to Google Play</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 2h12v20H6z"/><path d="M10 5h4"/></svg><div>iPhone app<span>Coming soon</span></div></li>
+    </ul>
   </div>
   <div class="scene">
     <div class="phone"><img src="img/budget.webp" width="780" height="1688" alt="The Budget screen: ₹4,250 to be budgeted, with what’s left in each category"></div>
@@ -238,7 +245,7 @@ footer img{height:26px;width:auto;margin-bottom:16px}footer b{display:block;colo
 <section class="faq" id="faq"><div class="wrap">
   <h2>Questions</h2>
   <details><summary>Is it free?</summary><p>Yes. Every budgeting feature is free, with as many categories and accounts as you want.</p></details>
-  <details><summary>Where’s the Android app?</summary><p>It’s in closed testing and will come to Google Play. Want to try it early? Write to <a href="mailto:buildsbyaj@gmail.com?subject=Money%20Manners%20testing">buildsbyaj@gmail.com</a>. Until then, the web app works in your phone’s browser.</p></details>
+  <details><summary>Are there Android and iPhone apps?</summary><p>Both are coming soon. The Android app is in closed testing and will come to Google Play first, then iPhone. Want to try Android early? Write to <a href="mailto:buildsbyaj@gmail.com?subject=Money%20Manners%20testing">buildsbyaj@gmail.com</a>. Until then, the web app works in your phone’s browser.</p></details>
   <details><summary>Does the web app work without internet?</summary><p>You need a connection to open it and to save to your account. If it drops while the page is open you can keep working, and it saves once you’re back.</p></details>
   <details><summary>Can I use it on a shared computer?</summary><p>Yes, but sign out when you’re done (Settings → Sign out). That saves your budget and clears it from the browser.</p></details>
   <details><summary>Does it only work in rupees?</summary><p>No. You pick your currency when you start.</p></details>
