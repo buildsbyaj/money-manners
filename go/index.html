@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <!-- Content-Security-Policy: only this site's own scripts run, and the app only talks to our API
+         proxy. Sign-in with Google is a page navigation, so it needs no entry here. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; connect-src 'self' https://money-manners-api.buildsbyaj.workers.dev; img-src 'self' data: blob: https://*.googleusercontent.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>Money Manners</title>
+    <meta name="description" content="Your Money Manners budget, in the browser." />
+    <meta name="theme-color" content="#0C0C0C" />
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="apple-touch-icon" href="./icon-192.png" />
+    <style id="expo-reset">
+      html { height: 100%; background: #0c0c0c; }
+      /* A phone-shaped column up to 900px, the whole window above that (the app switches to
+         its wide layout at the same width: src/utils/wideLayout.web.ts). The transform makes
+         body the frame for everything position: fixed, so sheets stay inside the column. */
+      body {
+        position: relative;
+        height: 100%;
+        height: 100dvh;
+        max-width: 560px;
+        margin: 0 auto;
+        overflow: hidden;
+        transform: translateZ(0);
+      }
+      @media (min-width: 900px) {
+        body { max-width: none; }
+        [role="button"]:hover { filter: brightness(1.1); }
+      }
+      #root { display: flex; height: 100%; flex: 1; }
+      /* See-through track, so it suits the dark and light themes. */
+      * { scrollbar-width: thin; scrollbar-color: rgba(128, 128, 128, 0.5) transparent; }
+      input:focus-visible, textarea:focus-visible { outline: 2px solid #ffd23f; }
+      dialog::backdrop { background: rgba(0, 0, 0, 0.6); }
+    </style>
+  <link rel="icon" href="/go/favicon.ico"/></head>
+  <body>
+    <noscript>Money Manners needs JavaScript to run.</noscript>
+    <div id="root"></div>
+  <script src="/go/_expo/static/js/web/index-9bddd5643aed964b5360e8af97aabb73.js" defer></script>
+</body>
+</html>
